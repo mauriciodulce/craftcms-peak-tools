@@ -60,7 +60,7 @@ class ImagesMissingAlt extends Widget
             ->sortByDesc('dateModified')
             ->values();
 
-        return ['html' => view('craftcms-peak-tools::widgets.images-missing-alt', [
+        return ['html' => view('craftcms-peak-tools::cp.widgets.images-missing-alt', [
             'images' => $images->take($this->limit ?: 5),
             'amount' => $images->count(),
         ])->render()];

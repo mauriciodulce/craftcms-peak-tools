@@ -11,6 +11,7 @@ use CraftCms\Cms\Image\Events\AssetTransformsInvalidating;
 use CraftCms\Cms\Plugin\Events\PluginInstalled;
 use CraftCms\Cms\Plugin\Plugin as BasePlugin;
 use CraftCms\Cms\ProjectConfig\ProjectConfig;
+use Illuminate\Support\Facades\Blade;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Event;
 use Illuminate\Support\Facades\View;
@@ -55,6 +56,7 @@ class Plugin extends BasePlugin
     public function boot(): void
     {
         $this->loadViewsFrom(__DIR__.'/../resources/views', 'craftcms-peak-tools');
+        Blade::anonymousComponentNamespace('craftcms-peak-tools::navigation', 'craftcms-peak-tools');
 
         $this->publishes([
             __DIR__.'/../resources/views' => resource_path('views/vendor/craftcms-peak-tools'),
