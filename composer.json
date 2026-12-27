@@ -1,0 +1,37 @@
+{
+    "name": "mauriciodulce/craftcms-peak-tools",
+    "description": "Craft CMS port of Statamic Peak Tools",
+    "type": "craft-plugin",
+    "version": "1.0.0-alpha.1",
+    "license": "GPL-3.0-or-later",
+    "authors": [
+        {
+            "name": "Mauricio Dulce",
+            "homepage": "https://github.com/mauriciodulce"
+        },
+        {
+            "name": "Studio 1902",
+            "homepage": "https://github.com/studio1902/statamic-peak-tools"
+        }
+    ],
+    "require": {
+        "php": "^8.5",
+        "craftcms/cms": "^6.0.0-beta.6"
+    },
+    "suggest": {
+        "ext-imagick": "Required to generate favicons.",
+        "mauriciodulce/craftcms-peak-seo": "Required for the tracker events of buttons and to output the pagination links in the head."
+    },
+    "autoload": {
+        "psr-4": {
+            "MauricioDulce\\PeakTools\\": "src/"
+        }
+    },
+    "extra": {
+        "name": "Peak Tools",
+        "handle": "craftcms-peak-tools",
+        "class": "MauricioDulce\\PeakTools\\Plugin",
+        "developer": "Mauricio Dulce",
+        "developerUrl": "https://github.com/mauriciodulce"
+    }
+}
